@@ -1,0 +1,154 @@
+WEBVTT
+
+00:00:02.040 --> 00:00:04.560
+Drug trials fail very often.
+
+00:00:04.560 --> 00:00:07.400
+They actually have a very low probability of success,
+
+00:00:07.400 --> 00:00:08.680
+which is one of the biggest problems
+
+00:00:08.680 --> 00:00:10.320
+in pharma biotech R&amp;D.
+
+00:00:10.760 --> 00:00:13.160
+Often times, we should have actually known
+
+00:00:13.160 --> 00:00:16.920
+the reasons for why the drug trial fails
+before we started it.
+
+00:00:17.480 --> 00:00:20.440
+What if we could precisely design
+for the real world
+
+00:00:20.440 --> 00:00:22.440
+constraints and targets from the start?
+
+00:00:23.680 --> 00:00:26.480
+Latent-X3 is our latest frontier model.
+
+00:00:26.480 --> 00:00:29.040
+It's designed to address the practical challenges
+
+00:00:29.040 --> 00:00:31.160
+that drug discovery faces.
+
+00:00:31.160 --> 00:00:33.880
+Solving them requires atomistic control.
+
+00:00:34.440 --> 00:00:37.840
+Modeling precise molecular behavior to unlock
+
+00:00:37.840 --> 00:00:40.080
+what was previously near impossible.
+
+00:00:41.320 --> 00:00:43.000
+One challenge is specificity
+
+00:00:43.000 --> 00:00:45.960
+of target binding to a similar protein
+
+00:00:45.960 --> 00:00:47.280
+in the human body
+
+00:00:47.280 --> 00:00:49.640
+can cause side effects and toxicity.
+
+00:00:49.640 --> 00:00:51.120
+This is hard to design for
+
+00:00:51.120 --> 00:00:54.120
+because these proteins
+are incredibly similar to each other.
+
+00:00:54.400 --> 00:00:57.040
+Another challenge is membrane targets,
+
+00:00:57.040 --> 00:00:58.080
+which often is where the diseases
+
+00:00:58.080 --> 00:00:58.760
+relevant targets live.
+
+00:00:58.760 --> 00:01:01.200
+Classical drug design really struggles here
+
+00:01:01.720 --> 00:01:04.280
+because these are not rigid proteins.
+
+00:01:04.280 --> 00:01:07.840
+They have intricate shape
+shifting structures with binding sites
+
+00:01:07.840 --> 00:01:08.880
+that are hard to reach.
+
+00:01:08.880 --> 00:01:11.280
+The last is multi-specific formats.
+
+00:01:11.280 --> 00:01:15.960
+This is when you design a molecule
+that deliberately binds to multiple targets,
+
+00:01:15.960 --> 00:01:19.080
+like bringing a cancer cell
+and an immune cell closer together.
+
+00:01:19.080 --> 00:01:21.560
+Traditionally, this is done through trial and error,
+
+00:01:21.560 --> 00:01:23.960
+but now this can be done with certainty.
+
+00:01:23.960 --> 00:01:27.480
+Within little over 12 months
+we've made tremendous progress.
+
+00:01:27.480 --> 00:01:31.280
+Enabling basic binder design,
+then peptide design,
+
+00:01:31.280 --> 00:01:35.720
+then antibody design, and doing all of that
+from just a web browser.
+
+00:01:36.200 --> 00:01:41.880
+Moving a new drug research project
+from discovery into the clinic
+
+00:01:41.880 --> 00:01:45.480
+and then to patients takes easily
+10 to 15 years.
+
+00:01:45.480 --> 00:01:49.960
+And projects that fail very late
+are an incredible wastage.
+
+00:01:49.960 --> 00:01:54.240
+Now Latent-X3 is the next step
+towards a world where researchers
+
+00:01:54.240 --> 00:01:58.760
+can intentionally create
+AI design medicines that just work.
+
+00:01:58.760 --> 00:02:01.840
+If you think about building
+airplanes or rockets.
+
+00:02:01.840 --> 00:02:06.040
+They were initially inspired by birds, but
+they're completely a different beast now.
+
+00:02:06.360 --> 00:02:08.720
+They're surpassing the
+capability of birds.
+
+00:02:08.720 --> 00:02:11.240
+That's how I'm thinking
+about therapeutics design.
+
+00:02:11.240 --> 00:02:12.560
+What are we going to build next?

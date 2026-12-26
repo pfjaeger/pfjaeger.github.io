@@ -57,21 +57,21 @@ avatar: "images/squared_headshot.jpg"
 # All the social media and other sites that we want to link to. The 'show' flag determines if the link is shown.
 # The order of this list controls the order of the links on the page. Feel free to add.
 links:
-  - github:
-      name: GitHub
+  - linked:
+      name: LinkedIn
       show: true
-      href: https://github.com/pfjaeger
-      icon: fab fa-github
+      href: https://www.linkedin.com/in/paul-f-jaeger-990285122/
+      icon: fab fa-linkedin
   - googlescholar:
       name: Google Scholar
       show: true
       href: https://scholar.google.de/citations?user=9B9-8h0AAAAJ&hl=de
       icon: fas fa-graduation-cap
-  - linked:
-      name: LinkedIn
+  - github:
+      name: GitHub
       show: true
-      href: https://www.linkedin.com/in/paul-f-jaeger-990285122/
-      icon: fab fa-linkedin  
+      href: https://github.com/pfjaeger
+      icon: fab fa-github
 
 
 # Extra HTML which will be displayed below the links. Keep it short. Leave empty to disable.
@@ -80,6 +80,17 @@ extra_html: |
 
  <br><br><br><br><br>
 
+  Introducing <a href="https://www.latentlabs.com/latent-x3/" style="text-decoration: underline;">Latent-X3</a> at Latent Labs 12/2026
+  <br><br>
+  <video controls playsinline preload="none" aria-label="Latent-X3 launch video"
+         style="width: 100%; aspect-ratio: 16 / 9;"
+         poster="https://www.latentlabs.com/wp-content/themes/latent-labs/assets/latent-x-3/processed/cover-poster.webp">
+    <source src="https://www.latentlabs.com/wp-content/themes/latent-labs/assets/latent-x-3/processed/cover-full.mp4" type="video/mp4">
+    <track kind="captions" src="captions/latent-x3.en.vtt" srclang="en" label="English">
+    <a href="https://www.latentlabs.com/latent-x3/">Watch the Latent-X3 video at Latent Labs</a>
+  </video>
+  <br><br><br><br><br>
+
   Co-initiator of the Helmholtz Foundation Model Initiative 08/2024
   <br><br>
   <iframe width="100%" height="600" src="https://www.youtube.com/embed/enA0Of36PP0?si=XLVrTUG7AlM50QUj" title="Helmholtz Foundation Model Initiative 08/2024" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -87,7 +98,7 @@ extra_html: |
   
   Oral ("top-5% paper") at ICLR 05/2023
   <br><br>
-  <a href="https://iclr.cc/virtual/2023/oral/12528" target="_blank">
+  <a class="d-block p-0" href="https://iclr.cc/virtual/2023/oral/12528" target="_blank">
     <img src="images/iclr_thumbnail.png" alt="Your Image Description" style="width:100%; height:auto;">
   </a>
 

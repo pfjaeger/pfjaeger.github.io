@@ -61,10 +61,43 @@ permalink: /
     </script>
     {% endif %}
 </head>
-<div class="glass-pane">
 <body class="fullscreen-background">
+<video id="protein-background" aria-hidden="true" muted playsinline loop preload="none"
+       disablepictureinpicture poster="{{ site.baseurl }}/images/proteins.webp"
+       src="{{ site.baseurl }}/images/proteins.mp4"></video>
+<button id="motion-toggle" type="button" aria-label="Play background animation" hidden>
+    <i class="fas fa-play" aria-hidden="true"></i>
+</button>
+<script>
+    (function () {
+        const video = document.getElementById('protein-background');
+        const toggle = document.getElementById('motion-toggle');
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
+        function updateToggle() {
+            const action = video.paused ? 'Play' : 'Pause';
+            toggle.title = action + ' background animation';
+            toggle.setAttribute('aria-label', toggle.title);
+            toggle.firstElementChild.className = video.paused ? 'fas fa-play' : 'fas fa-pause';
+        }
 
+        video.addEventListener('play', updateToggle);
+        video.addEventListener('pause', updateToggle);
+        video.addEventListener('error', () => { toggle.hidden = true; });
+        toggle.addEventListener('click', () => {
+            if (video.paused) video.play().catch(updateToggle);
+            else video.pause();
+        });
+        toggle.hidden = false;
+        updateToggle();
+        if (!reducedMotion.matches) video.play().catch(updateToggle);
+        reducedMotion.addEventListener('change', () => {
+            if (reducedMotion.matches) video.pause();
+        });
+    }());
+</script>
+
+<div class="glass-pane">
 <div class="container fuse-core-content pb-4">
 
 <div class="row pt-sm-4">
@@ -102,9 +135,12 @@ permalink: /
 <div class="container"><div class="row">
     <div class="col text-center"><br><br><br><br><br><br><br><br><br><br><br><br><br>
         <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-        gifs hosted by giphy.com<br><br> Copyright &copy; Paul F. Jaeger {{ 'now' | date: "%Y" }} </div>
+        Background structures from the Protein Data Bank<br>
+        <a class="text-light" href="https://www.rcsb.org/structure/1MBN">Myoglobin (1MBN)</a> &middot;
+        <a class="text-light" href="https://www.rcsb.org/structure/1UBQ">Ubiquitin (1UBQ)</a>
+        <br><br> Copyright &copy; Paul F. Jaeger {{ 'now' | date: "%Y" }} </div>
 </div></div>
 </div>
-</body>
 </div>
+</body>
 </html>
