@@ -40,26 +40,6 @@ body {
     }
 }
 
-#motion-toggle {
-    position: absolute;
-    top: 1rem;
-    right: 1rem;
-    z-index: 1;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    border: 1px solid rgba(255, 249, 230, .45);
-    background-color: rgba(4, 6, 17, .55);
-    color: #fff9e6;
-    font-size: .85rem;
-    cursor: pointer;
-
-    &:hover, &:focus {
-        border-color: currentColor;
-        background-color: #040611;
-    }
-}
-
 div.glass-pane {
     background-color: rgba(0, 0, 0, .35);
     min-height: 100vh;

@@ -62,40 +62,10 @@ permalink: /
     {% endif %}
 </head>
 <body class="fullscreen-background">
-<video id="protein-background" aria-hidden="true" muted playsinline loop preload="none"
-       disablepictureinpicture poster="{{ site.baseurl }}/images/proteins.webp"
+<video id="protein-background" aria-hidden="true" autoplay muted playsinline loop
+       disablepictureinpicture disableremoteplayback
+       poster="{{ site.baseurl }}/images/proteins.webp"
        src="{{ site.baseurl }}/images/proteins.mp4"></video>
-<button id="motion-toggle" type="button" aria-label="Play background animation" hidden>
-    <i class="fas fa-play" aria-hidden="true"></i>
-</button>
-<script>
-    (function () {
-        const video = document.getElementById('protein-background');
-        const toggle = document.getElementById('motion-toggle');
-        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-        function updateToggle() {
-            const action = video.paused ? 'Play' : 'Pause';
-            toggle.title = action + ' background animation';
-            toggle.setAttribute('aria-label', toggle.title);
-            toggle.firstElementChild.className = video.paused ? 'fas fa-play' : 'fas fa-pause';
-        }
-
-        video.addEventListener('play', updateToggle);
-        video.addEventListener('pause', updateToggle);
-        video.addEventListener('error', () => { toggle.hidden = true; });
-        toggle.addEventListener('click', () => {
-            if (video.paused) video.play().catch(updateToggle);
-            else video.pause();
-        });
-        toggle.hidden = false;
-        updateToggle();
-        if (!reducedMotion.matches) video.play().catch(updateToggle);
-        reducedMotion.addEventListener('change', () => {
-            if (reducedMotion.matches) video.pause();
-        });
-    }());
-</script>
 
 <div class="glass-pane">
 <div class="container fuse-core-content pb-4">
